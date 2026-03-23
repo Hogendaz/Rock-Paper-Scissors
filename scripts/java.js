@@ -56,12 +56,14 @@ function playRound() {
 
     while (game) {
         playRound();
+        
+        alert(`Computer scored ${computerScore} You Scored ${humanScore}`);
+
         let restart = prompt("Do you want to continue Yes/No");
 
         if (restart.toLowerCase() == "yes" || restart.toLowerCase() == "y" ) {
             game = true;
         } else {
             game = false;
-            alert(`Computer scored ${computerScore} You Scored ${humanScore}`);
         }
 }
